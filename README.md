@@ -81,6 +81,7 @@ INPUT
 <img width="1082" height="755" alt="Screenshot 2026-12-06 175643" src="https://github.com/user-attachments/assets/d3e16bb0-c07e-4796-b176-1541c9dd3017" />
 
 OUTPUT
+
 <img width="764" height="654" alt="Screenshot 2026-12-08 181037" src="https://github.com/user-attachments/assets/d82482c4-62e9-41de-89ac-f8988fbe5732" />
 
 RESULT
